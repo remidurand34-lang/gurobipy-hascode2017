@@ -4,7 +4,7 @@ from gurobipy import GRB
 
 
 ##--- Le but de ce projet et du Hascode 2017 est d'avec un nombre données d'endpoints, de caches et de videos,
-##--- de minimiser quelle vidéo est à mettre dans les caches afin de minimiser le temps moyen d'attente.
+##--- de minimiser quelle vidéo est à mettre dans les caches afin de maximiser le gain de latence.
 
 
 ##--- Pour ce faire, trois fonctions ont été implémentées afin de résoudre ce problème d'optimisation via Gurobipy.
